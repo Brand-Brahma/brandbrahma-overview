@@ -8,7 +8,7 @@
 
 Five AI operating systems · 30+ AI agents · one brand brain
 
-▶ **[Open the interactive sale overview](index.html)** · 🌐 **[brandbrahma.com](https://www.brandbrahma.com)**
+▶ **[Open the interactive sale overview](https://brand-brahma.github.io/brandbrahma-overview/)** · 🌐 **[brandbrahma.com](https://www.brandbrahma.com)**
 
 ---
 
