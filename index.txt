@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BrandBrahma · The agentic AI platform for brand creation · For sale</title>
-<meta name="description" content="BrandBrahma is for sale: five AI operating systems and 30+ AI agents that name, brand, market and sell a business from one brand brain.">
+<meta name="claude:search" content="An interactive sale overview for the BrandBrahma AI platform. Visitors click through its five AI operating systems, everything included in the sale (55+ domains, social pages with 45,000 followers, blogs, walkthroughs), the journey from idea to a brand that sells, pricing and a live, built and coming-soon feature list. Navy, orange and cream brand styling, laid out like a startup pitch site.">
+<meta name="description" content="BrandBrahma is for sale: five AI operating systems and 30+ AI agents, 55+ domains, social pages with 45,000 followers, blogs and walkthroughs.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -186,6 +187,18 @@ section.alt{background:var(--bg2)}
 .check li::before{content:"✓";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;font-size:13px}
 .check b{display:block}
 .check span{color:var(--muted);font-size:14px}
+/* sale assets */
+.assets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+@media (max-width:920px){.assets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.assets{grid-template-columns:1fr}}
+.asset{border:1px solid var(--line);border-radius:18px;padding:22px;background:rgba(27,42,94,.38);text-align:left;display:flex;flex-direction:column;gap:6px;min-width:0}
+.asset.big{background:linear-gradient(160deg,rgba(232,89,10,.18),rgba(27,42,94,.4));border-color:rgba(255,133,64,.45)}
+.asset .ic{font-size:26px;line-height:1}
+.asset .num{font-family:var(--display);font-size:clamp(36px,4vw,52px);line-height:1;margin-top:6px}
+.asset h3{font-family:var(--body);font-size:16.5px;font-weight:700}
+.asset p{color:var(--muted);font-size:14px}
+.asset .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.asset .tags span{font-size:12px;border:1px solid var(--line2);border-radius:999px;padding:3px 9px;color:var(--fg)}
 /* footer */
 .closing{text-align:center;padding:110px 0}
 .closing h2{font-size:clamp(38px,6vw,76px)}
@@ -202,7 +215,7 @@ section.alt{background:var(--bg2)}
   <div class="wrap">
     <a class="logo" href="#top">Brand<span>Brahma</span></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#problem">Problem</a><a href="#journey">Journey</a><a href="#os">Five OS</a><a href="#loop">How it works</a>
+      <a href="#sale">In the sale</a><a href="#problem">Problem</a><a href="#journey">Journey</a><a href="#os">Five OS</a><a href="#loop">How it works</a>
       <a href="#why">Why buy</a><a href="#model">Model</a><a href="#traction">Traction</a><a href="#tech">Tech</a>
       <a href="#status">Status</a><a href="#get">You get</a><a href="#contact">Contact</a>
     </nav>
@@ -224,28 +237,48 @@ section.alt{background:var(--bg2)}
     <path d="M1200,350 C900,350 780,350 600,350"/>
   </svg>
   <div class="wrap">
-    <span class="forsale"><b>For sale</b> The complete platform, code, AI engines, brand and domain</span>
+    <span class="forsale"><b>For sale</b> Everything: the site, 55+ domains, 45,000 followers, blogs, walkthroughs and the idea</span>
     <h1 id="h1">The agentic AI platform<br>for <em>brand creation</em>.</h1>
     <p class="verbs" aria-label="Name it. Brand it. Market it. Sell it.">
       <span>Name it.</span> <span>Brand it.</span> <span>Market it.</span> <span>Sell it.</span>
     </p>
     <p class="lede">BrandBrahma is one AI platform for a whole business: <b>5 AI operating systems and 30+ AI agents</b> that find the name, design the logo and videos, grow the marketing, find the buyers and sell the right domain. One brief, one brand brain, from idea to a brand that sells.</p>
     <div class="cta">
-      <a class="btn primary" href="#get">See what the buyer gets</a>
+      <a class="btn primary" href="#sale">See everything in the sale</a>
       <a class="btn" href="#os">Explore the five OS</a>
     </div>
     <div class="stats">
       <div class="stat"><b data-count="5">5</b><span>AI operating systems, all live</span></div>
       <div class="stat"><b data-count="30" data-suffix="+">30+</b><span>AI agents in production</span></div>
+      <div class="stat"><b data-count="55" data-suffix="+">55+</b><span>pre-registered domain names</span></div>
+      <div class="stat"><b data-count="45" data-suffix="K">45K</b><span>social media followers</span></div>
       <div class="stat"><b data-count="525" data-suffix="K">525K</b><span>lines of product code</span></div>
-      <div class="stat"><b data-count="50" data-suffix="+">50+</b><span>AI, data and platform integrations</span></div>
-      <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>organic revenue, zero ad spend</span></div>
     </div>
   </div>
 </section>
 
+<!-- EVERYTHING IN THE SALE -->
+<section id="sale" class="alt" aria-labelledby="sale-h">
+  <div class="wrap">
+    <div class="eyebrow">Everything included in the sale</div>
+    <h2 id="sale-h" class="h2">Not just the code. <em>The whole business.</em></h2>
+    <p class="lede">The site and platform, a domain portfolio, an audience, the content that feeds it, and the idea behind it all, handed over together.</p>
+    <div class="assets">
+      <div class="asset big"><span class="ic" aria-hidden="true">🌐</span><div class="num">5 OS</div><h3>The site and platform</h3><p>brandbrahma.com, live since October 2026: 30+ agents, Creator Hub, the credit wallet, plans and payments, customer accounts and all source code.</p></div>
+      <div class="asset big"><span class="ic" aria-hidden="true">🔤</span><div class="num">55+</div><h3>Pre-registered domain names</h3><p>A ready portfolio of brandable domains to resell on the marketplace, launch new products on or keep as brand assets.</p></div>
+      <div class="asset big"><span class="ic" aria-hidden="true">📣</span><div class="num">45,000</div><h3>Social media followers</h3><p>Every BrandBrahma social page, with its audience.</p><div class="tags"><span>Facebook</span><span>Instagram</span><span>LinkedIn</span><span>X</span><span>Pinterest</span><span>YouTube</span></div></div>
+      <div class="asset big"><span class="ic" aria-hidden="true">✍️</span><div class="num">3 blogs</div><h3>All the blogs</h3><p>The brandbrahma.com blog plus the Medium and Substack accounts, with every article and drafted posts for each tool.</p><div class="tags"><span>brandbrahma.com</span><span>Medium</span><span>Substack</span></div></div>
+      <div class="asset"><span class="ic" aria-hidden="true">🎓</span><div class="num">27</div><h3>Published walkthroughs</h3><p>Step-by-step guides for naming, branding, video, marketing, sales and the marketplace, with more written and ready to publish.</p></div>
+      <div class="asset"><span class="ic" aria-hidden="true">🎬</span><div class="num">9 tools</div><h3>Videos and launch content</h3><p>Narrated demos and ad cuts in 16:9, 1:1 and 9:16, a launch trailer, a YouTube pack, pitch decks and a content kit per tool.</p></div>
+      <div class="asset"><span class="ic" aria-hidden="true">💡</span><div class="num">The idea</div><h3>Name, concept and roadmap</h3><p>The BrandBrahma brand, "agentic AI for brand creation", the five-OS model on one brand brain, and the plan for one prompt that builds an entire brand.</p></div>
+      <div class="asset"><span class="ic" aria-hidden="true">📚</span><div class="num">≈ 310</div><h3>Documents of know-how</h3><p>Plans with decision logs, release notes with rollback steps, review scripts, pricing and margin rules, plus a founder handover.</p></div>
+    </div>
+    <p class="note">Counts for domains, followers and accounts are founder-reported (December 2026). Full lists and account access are shared under NDA.</p>
+  </div>
+</section>
+
 <!-- BRAHMA -->
-<section class="alt" aria-labelledby="brahma">
+<section aria-labelledby="brahma">
   <div class="wrap grid g2" style="align-items:center;gap:48px">
     <div class="reveal">
       <div class="eyebrow">Brahma · the creator</div>
@@ -318,7 +351,7 @@ section.alt{background:var(--bg2)}
   <div class="wrap">
     <div class="eyebrow">05 · Why buy BrandBrahma</div>
     <h2 id="why-h" class="h2">Years of build, <em>ready to scale</em>.</h2>
-    <div class="grid g4" style="margin-top:36px" id="whyGrid"></div>
+    <div class="grid g3" style="margin-top:36px" id="whyGrid"></div>
   </div>
 </section>
 
@@ -363,6 +396,7 @@ section.alt{background:var(--bg2)}
       <div class="card"><h3 style="font-family:var(--display);font-weight:400;font-size:40px">Oct 2026</h3><p>All five operating systems live on brandbrahma.com.</p></div>
       <div class="card"><h3 style="font-family:var(--display);font-weight:400;font-size:40px">≈ $4K</h3><p>Revenue in the first two months, 100% organic, zero ad spend.</p></div>
       <div class="card"><h3 style="font-family:var(--display);font-weight:400;font-size:40px">INR + USD</h3><p>Credit economy, subscriptions and marketplace transactions all live.</p></div>
+      <div class="card"><h3 style="font-family:var(--display);font-weight:400;font-size:40px">45,000</h3><p>Followers across BrandBrahma's social pages, plus three blogs and 27 published walkthroughs.</p></div>
       <div class="card"><h3>Real brands shipped</h3><p>Client brands delivered with Branding OS; names found with Naming OS and launched, such as Zysia, Maera, Avnee, Vayoo and LucidHunch.</p></div>
       <div class="card"><h3>Platform approvals</h3><p>Google Ads API Basic access approved. Meta, LinkedIn, Google and Pinterest review scripts ready.</p></div>
       <div class="card"><h3>Marketing ready to run</h3><p>Narrated demo and ad videos for nine tools, a launch trailer and a YouTube upload pack.</p></div>
@@ -420,14 +454,18 @@ section.alt{background:var(--bg2)}
   <div class="wrap grid g2" style="gap:48px;align-items:start">
     <div>
       <div class="eyebrow">10 · What the buyer gets</div>
-      <h2 id="get-h" class="h2">The whole company's <em>product</em>, in one handover.</h2>
-      <p class="lede">Source, engines, brand, content and the documentation that makes it runnable on day one.</p>
+      <h2 id="get-h" class="h2">The whole business, <em>in one handover</em>.</h2>
+      <p class="lede">Platform, domains, audience, content, the idea and the documentation that makes it runnable on day one.</p><p class="note">Domain, follower and account counts are founder-reported; lists and access are shared under NDA.</p>
     </div>
     <ul class="check">
-      <li><div><b>Complete source code</b><span>24 live WordPress plugins, 4 AWS AI engines, deploy scripts and every test harness.</span></div></li>
-      <li><div><b>The live business</b><span>brandbrahma.com, the BrandBrahma brand, design system, landing pages, content and the credit economy (on terms agreed in the sale).</span></div></li>
+      <li><div><b>The site and platform</b><span>brandbrahma.com with all five AI operating systems, customer accounts, the credit economy, and the complete source code: 24 WordPress plugins, 4 AWS AI engines, deploy scripts and every test harness.</span></div></li>
+      <li><div><b>55+ pre-registered domain names</b><span>Ready to sell, build on or keep.</span></div></li>
+      <li><div><b>All social media pages, 45,000 followers</b><span>Facebook, Instagram, LinkedIn, X, Pinterest and YouTube.</span></div></li>
+      <li><div><b>All the blogs</b><span>The brandbrahma.com blog, plus the Medium and Substack accounts.</span></div></li>
+      <li><div><b>Walkthroughs</b><span>27 published on brandbrahma.com, plus more ready to publish.</span></div></li>
+      <li><div><b>Marketing assets</b><span>Narrated demo videos and ad cuts for nine tools, a launch trailer, YouTube pack, pitch decks and a content kit per tool.</span></div></li>
+      <li><div><b>The idea</b><span>The BrandBrahma name and brand, the concept, the five-OS model and the roadmap.</span></div></li>
       <li><div><b>≈ 310 plain-language documents</b><span>Product plans, decision logs, release notes with rollback steps, platform review scripts.</span></div></li>
-      <li><div><b>Marketing assets</b><span>Narrated demo videos and ad cuts (16:9, 1:1, 9:16) for nine tools, a launch trailer, YouTube pack and pitch decks.</span></div></li>
       <li><div><b>Platform access</b><span>Transferable where each platform allows, including approved Google Ads API access and the AWS setup.</span></div></li>
       <li><div><b>Founder handover</b><span>A walkthrough of operations, releases and engines (terms to agree).</span></div></li>
     </ul>
@@ -570,8 +608,9 @@ section.alt{background:var(--bg2)}
     ['A funnel that converts free','15+ free audits and tools hand their result into a paid agent. First revenue came with zero ad spend.'],
     ['India-first, global-ready','20+ languages, Sanskrit naming, IP India and MCA, INR with GST, Indian-script video, plus USD and international cards.'],
     ['Serious engineering','≈ 525K lines, 4 AWS engines, 214 release harnesses, 468 engine tests, rollback notes for every version.'],
-    ['Operable without developers','Built and run by a no-code founder. Prices, plans, switches and engines all live in WP Admin.']];
-  $('#whyGrid').innerHTML=W.map(function(w,i){return '<div class="card reveal"><div class="mono" style="color:var(--orange2);font-size:12px">0'+(i+1)+'</div><h3 style="margin-top:6px">'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join('');
+    ['Operable without developers','Built and run by a no-code founder. Prices, plans, switches and engines all live in WP Admin.'],
+    ['An audience on day one','55+ domains, social pages with 45,000 followers, three blogs and 27 walkthroughs: distribution most SaaS sales don\'t include.']];
+  $('#whyGrid').innerHTML=W.map(function(w,i){return '<div class="card reveal"><div class="mono" style="color:var(--orange2);font-size:12px">'+(i<9?'0':'')+(i+1)+'</div><h3 style="margin-top:6px">'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join('');
   $$('#whyGrid .reveal').forEach(function(el){io.observe(el)});
 
   /* plans */

@@ -12,7 +12,7 @@ Five AI operating systems · 30+ AI agents · one brand brain
 
 ---
 
-**FOR SALE · The complete BrandBrahma platform: product, code, AI engines, brand, domain and content.**
+**FOR SALE · Everything: the site and platform, 55+ pre-registered domains, social pages with 45,000 followers, all blogs (incl. Medium and Substack), walkthroughs and the idea.**
 
 </div>
 
@@ -29,14 +29,15 @@ The name is the brief. *Brahma* is the creator in Sanskrit cosmology: Brahma doe
 So every agent here is held to one test, **did it make something?** Not did it analyse, score or recommend.
 **Create, not consult. Build, not benchmark.**
 
-| 5 | 30+ | ≈ 525,000 | Oct 2026 | 100% |
+| 5 | 30+ | 55+ | 45,000 | ≈ 525,000 |
 |:-:|:-:|:-:|:-:|:-:|
-| AI operating systems, all live | AI agents in production | lines of product code | live on brandbrahma.com | organic revenue, zero ad spend |
+| AI operating systems, all live | AI agents in production | pre-registered domain names | social media followers | lines of product code |
 
 ---
 
 ## Contents
 
+0. [Everything included in the sale](#everything-included-in-the-sale)
 1. [The problem it solves](#1-the-problem-it-solves)
 2. [Why buy BrandBrahma](#2-why-buy-brandbrahma)
 3. [The five AI operating systems](#3-the-five-ai-operating-systems)
@@ -54,6 +55,26 @@ So every agent here is held to one test, **did it make something?** Not did it a
 15. [The next chapter](#15-the-next-chapter)
 16. [Built by one founder](#16-built-by-one-founder)
 17. [Talk to us](#17-talk-to-us)
+
+---
+
+## Everything included in the sale
+
+The buyer gets the whole business, not just the code. *Counts are founder-reported (December 2026); the full lists
+are in the data room.*
+
+| | Asset | What it is |
+|:-:|---|---|
+| 🌐 | **The site and platform** | brandbrahma.com, live since October 2026: all five AI operating systems, 30+ agents, Creator Hub, the credit wallet, plans and payments, customer accounts, and the full source code (24 WordPress plugins and 4 AWS AI engines) |
+| 🔤 | **55+ pre-registered domain names** | A ready portfolio of brandable domains held by BrandBrahma, to resell on the marketplace, use for new products or keep as brand assets |
+| 📣 | **Social media pages with 45,000 followers** | BrandBrahma's own pages on Facebook, Instagram, LinkedIn, X, Pinterest and YouTube (@brandbrahmaHQ), with a combined audience of 45,000 followers |
+| ✍️ | **All the blogs** | The BrandBrahma blog on brandbrahma.com plus the **Medium** and **Substack** accounts, with every published article and a library of drafted posts for each tool |
+| 🎓 | **Walkthroughs** | 27 published step-by-step walkthroughs on brandbrahma.com (naming, branding, video, marketing, sales and marketplace), plus more written and ready to publish |
+| 🎬 | **Video and launch content** | Narrated demo videos and ad cuts (16:9, 1:1, 9:16) for nine tools, a launch trailer, YouTube titles, descriptions and thumbnails, and a content kit per tool (product brief, voice scripts, post text, blog and walkthrough) |
+| 💡 | **The idea** | The BrandBrahma name and brand, the "agentic AI for brand creation" concept, the five-OS model on one brand brain, the product plans and the roadmap to "one prompt that builds an entire brand" |
+| 📚 | **Know-how** | ≈ 310 plain-language documents: plans with decision logs, release notes with rollback steps, platform review scripts, pricing and margin rules |
+| 🔑 | **Platform access** | Transferable where each platform allows, including the approved Google Ads API access and the AWS setup |
+| 🤝 | **Founder handover** | A walkthrough of operations, releases and engines (terms to agree) |
 
 ---
 
@@ -111,7 +132,10 @@ marketer and the person who has to make the logo work.
 7. **Serious engineering for its age.** ≈ 450,000 lines in 24 live WordPress plugins plus ≈ 76,000 lines in four
    serverless AI engines on AWS, 214 release test harnesses, 468 engine unit tests, and written release notes with a
    rollback for every version.
-8. **Operable by a non-developer.** The whole platform was built and is run by a no-code founder. Prices, plans, launch
+8. **An audience and assets on day one.** 55+ pre-registered domains, social pages with 45,000 followers, blogs on
+   brandbrahma.com, Medium and Substack, and 27 published walkthroughs: distribution most SaaS acquisitions don't come
+   with.
+9. **Operable by a non-developer.** The whole platform was built and is run by a no-code founder. Prices, plans, launch
    switches, engines and payments are all managed from WordPress admin, and every release has plain-language upload and
    rollback steps.
 
@@ -333,6 +357,8 @@ serious buyers under NDA.*
 - **Live since October 2026**, all five operating systems on brandbrahma.com.
 - **First revenue: ≈ $4K in the first two months, 100% organic, zero ad spend.**
 - **Credit economy, subscriptions and marketplace transactions all live**, in INR and USD.
+- **An audience of 45,000 followers** across BrandBrahma's social pages, plus blogs on brandbrahma.com, Medium and
+  Substack, and 27 published walkthroughs.
 - **Real client brands** delivered with Branding OS; names found with Naming OS and shipped.
 - **Google Ads API Basic access approved**; Meta, LinkedIn, Google and Pinterest review scripts prepared.
 - **Ready-made marketing:** narrated demo and ad videos for nine tools, a launch trailer and a YouTube upload pack.
@@ -466,17 +492,24 @@ A buyer should confirm exact live versions in WP Admin → Plugins during due di
 
 ## 14. What the buyer gets
 
-1. **The complete source code:** 24 live WordPress plugins, 4 AWS AI engines, deploy scripts, 214 test harnesses and
-   468 engine unit tests.
-2. **The live business:** brandbrahma.com and the BrandBrahma brand, design system, landing pages, content, customer
-   accounts and the credit economy (on terms agreed in the sale).
-3. **≈ 310 documents:** product plans with decision logs, release notes with rollback steps, platform review scripts,
-   all in plain language.
-4. **Marketing assets ready to use:** narrated demo videos and ad cuts (16:9, 1:1, 9:16) for nine tools, a launch
-   trailer, YouTube titles, descriptions and thumbnails, and pitch decks.
-5. **Platform access** that can be transferred where each platform allows, including the approved Google Ads API
-   access and the AWS setup.
-6. **A founder handover** to walk the new owner through operations (terms to agree).
+In one handover, everything listed in [Everything included in the sale](#everything-included-in-the-sale):
+
+1. **The site and platform:** brandbrahma.com with all five AI operating systems, customer accounts, the credit economy,
+   and the complete source code (24 live WordPress plugins, 4 AWS AI engines, deploy scripts, 214 test harnesses and
+   468 engine unit tests).
+2. **55+ pre-registered domain names**, ready to sell, use or keep.
+3. **All social media pages, with 45,000 followers:** Facebook, Instagram, LinkedIn, X, Pinterest and YouTube.
+4. **All the blogs:** the brandbrahma.com blog, plus the Medium and Substack accounts.
+5. **Walkthroughs:** 27 published on brandbrahma.com, plus more ready to publish.
+6. **Marketing assets:** narrated demo videos and ad cuts for nine tools, a launch trailer, YouTube pack, pitch decks
+   and a content kit per tool.
+7. **The idea:** the BrandBrahma name and brand, the concept, the five-OS model and the roadmap.
+8. **≈ 310 documents** of plans, decisions, release notes and review scripts.
+9. **Platform access** that can be transferred where each platform allows, including the approved Google Ads API access
+   and the AWS setup.
+10. **A founder handover** to walk the new owner through operations (terms to agree).
+
+Counts for domains, followers and accounts are founder-reported; full lists and account access are shared under NDA.
 
 ---
 
