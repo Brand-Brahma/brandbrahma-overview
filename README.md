@@ -541,7 +541,7 @@ owner run it.
 
 ## 17. Talk to us
 
-For acquisition enquiries, contact the founder through [brandbrahma.com](https://www.brandbrahma.com). A detailed data
+For acquisition enquiries, email the founder at [admin@brandbrahma.com](mailto:admin@brandbrahma.com) or visit [brandbrahma.com](https://www.brandbrahma.com). A detailed data
 room (revenue by source, users, costs, accounts) is available under NDA.
 
 <div align="center">
