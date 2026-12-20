@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BrandBrahma · The agentic AI platform for brand creation · For sale</title>
+<meta name="description" content="BrandBrahma is for sale: five AI operating systems and 30+ AI agents that name, brand, market and sell a business from one brand brain.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#0E1631;--bg2:#142046;--bg3:#1B2A5E;--line:rgba(253,250,245,.12);--line2:rgba(253,250,245,.22);
+  --fg:#FDFAF5;--muted:#B4BBD3;--dim:#7E87A8;
+  --orange:#E8590A;--orange2:#FF8540;--btn:#CC4B09;
+  --paper:#FDFAF5;--ink:#17203F;--inkmuted:#5A6385;
+  --good:#3CC48A;--warn:#F2B33D;--soon:#86A8FF;
+  --display:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.08;text-wrap:balance}
+p{margin:0}
+a{color:var(--orange2)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--orange2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+/* top bar */
+.bar{position:sticky;top:0;z-index:40;background:rgba(14,22,49,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-family:var(--display);font-size:24px;text-decoration:none;color:var(--fg);white-space:nowrap}
+.logo span{color:var(--orange)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--muted);text-decoration:none;font-size:13.5px;font-weight:600;padding:7px 11px;border-radius:999px;white-space:nowrap}
+.nav a:hover,.nav a.on{color:var(--fg);background:var(--line)}
+.sale{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--orange);color:var(--orange2);border-radius:999px;padding:5px 10px;white-space:nowrap}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--orange),var(--orange2))}
+/* sections */
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--bg2)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange2);display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.eyebrow::after{content:"";height:1px;width:48px;background:var(--orange);opacity:.6}
+.h2{font-size:clamp(34px,4.8vw,60px)}
+.h2 em{color:var(--orange2)}
+.lede{color:var(--muted);font-size:clamp(16px,1.6vw,19px);max-width:68ch;margin-top:18px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:920px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}section{padding:72px 0}}
+.card{border:1px solid var(--line);background:rgba(27,42,94,.38);border-radius:16px;padding:22px;min-width:0}
+.card h3{font-family:var(--body);font-size:17px;font-weight:700;margin-bottom:6px}
+.card p{color:var(--muted);font-size:14.5px}
+.paper{background:var(--paper);color:var(--ink);border-radius:18px;padding:28px;min-width:0}
+.paper .muted{color:var(--inkmuted)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);background:transparent;color:var(--fg);border-radius:999px;padding:11px 20px;font-weight:700;font-size:15px;text-decoration:none}
+.btn:hover{border-color:var(--orange2)}
+.btn.primary{background:var(--btn);border-color:var(--btn);color:#fff}
+.btn.primary:hover{background:var(--orange)}
+.chip{border:1px solid var(--line2);background:transparent;border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600;color:var(--fg)}
+.chip:hover{border-color:var(--orange2)}
+.chip[aria-pressed="true"],.chip[aria-selected="true"]{background:var(--fg);color:var(--ink);border-color:var(--fg)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:3px 9px;border:1px solid currentColor;white-space:nowrap}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.live{color:var(--good)}.built{color:var(--warn)}.soon{color:var(--soon)}.free{color:var(--orange2)}
+.paper .live{color:#0F8A57}.paper .built{color:#A86A00}.paper .soon{color:#2E55C9}.paper .free{color:#B84505}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:110px 0 90px;border-bottom:1px solid var(--line)}
+.hero svg.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
+.lines path{fill:none;stroke:rgba(253,250,245,.10);stroke-width:1}
+.lines .run{stroke:var(--orange);stroke-width:2;stroke-dasharray:6 900;animation:run 7s linear infinite}
+@keyframes run{from{stroke-dashoffset:906}to{stroke-dashoffset:0}}
+.hero .wrap{position:relative;text-align:center}
+.forsale{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line2);background:rgba(14,22,49,.7);border-radius:999px;padding:6px 8px 6px 14px;font-size:13.5px;color:var(--muted)}
+.forsale b{background:var(--orange);color:#fff;border-radius:999px;padding:3px 10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.hero h1{font-size:clamp(46px,8vw,104px);margin-top:26px}
+.hero h1 em{color:var(--orange2)}
+.verbs{font-family:var(--display);font-size:clamp(22px,3vw,34px);margin-top:18px;color:var(--muted)}
+.verbs span{transition:color .3s}
+.verbs span.on{color:var(--fg)}
+.hero .lede{margin:22px auto 0;text-align:center}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:60px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);text-align:left}
+.stat{padding:20px 16px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--muted)}
+@media (max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-bottom:1px solid var(--line)}.stat:nth-child(2n){border-right:0}}
+/* brahma quote */
+.quote{font-family:var(--display);font-size:clamp(26px,3.4vw,42px);line-height:1.2;max-width:28ch}
+.quote em{color:var(--orange2)}
+.tagrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-top:22px}
+/* problem toggle */
+.compare{margin-top:36px}
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+@media (max-width:820px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tool{border:1px dashed var(--line2);border-radius:14px;padding:16px;transition:all .35s}
+.tool b{display:block;font-size:15px}
+.tool span{font-size:13px;color:var(--muted)}
+.tool i{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--orange2);display:block;margin-top:6px}
+.compare.with .tool{border-style:solid;border-color:rgba(60,196,138,.45);background:rgba(60,196,138,.06)}
+.compare.with .tool i{color:var(--good)}
+.verdict{margin-top:18px;font-size:15px;color:var(--muted)}
+.verdict b{color:var(--fg)}
+/* journey */
+.journey{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:36px}
+@media (max-width:820px){.journey{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.step{border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left;background:transparent;position:relative}
+.step small{font-family:var(--mono);font-size:11px;color:var(--orange2);letter-spacing:.1em;display:block}
+.step b{display:block;font-family:var(--display);font-weight:400;font-size:24px;margin-top:4px}
+.step span{font-size:13px;color:var(--muted)}
+.step[aria-selected="true"]{border-color:var(--orange);background:rgba(232,89,10,.10)}
+.jpanel{margin-top:16px;display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+@media (max-width:820px){.jpanel{grid-template-columns:1fr}}
+.term{background:#0A1026;border:1px solid var(--line);border-radius:14px;padding:18px;font-family:var(--mono);font-size:13px;line-height:1.75;color:#D7DCEC;min-height:210px}
+.term .k{color:var(--orange2)}.term .ok{color:var(--good)}.term .d{color:var(--dim)}
+.brainline{margin-top:14px;font-size:13.5px;color:var(--muted)}
+/* os explorer */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:32px}
+.ospanel{margin-top:18px}
+.oshead{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end}
+.oshead h3{font-size:clamp(28px,3.4vw,42px)}
+.oshead p{color:var(--inkmuted);max-width:60ch;margin-top:8px}
+.agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+@media (max-width:920px){.agents{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.agents{grid-template-columns:1fr}}
+.agent{border:1px solid #E6E1D7;border-radius:12px;padding:13px 14px;background:#fff}
+.agent b{font-size:14.5px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.agent span{font-size:13px;color:var(--inkmuted);display:block;margin-top:3px}
+.ospoints{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.ospoints li{padding-left:22px;position:relative;font-size:14.5px}
+.ospoints li::before{content:"";position:absolute;left:4px;top:9px;width:8px;height:8px;border-radius:2px;background:var(--orange)}
+/* loop */
+.loop{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:36px}
+@media (max-width:820px){.loop{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stage{border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left;background:transparent}
+.stage small{font-family:var(--mono);color:var(--dim);font-size:11px}
+.stage b{display:block;font-size:17px;margin-top:4px}
+.stage[aria-selected="true"]{border-color:var(--orange);background:rgba(232,89,10,.10)}
+.stage[aria-selected="true"] small{color:var(--orange2)}
+.loopout{margin-top:16px}
+/* pricing */
+.toggles{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--ink)}
+.plans{margin-top:18px}
+.plan .price{font-family:var(--display);font-size:42px;line-height:1;margin:12px 0 4px}
+.plan .price small{font-family:var(--body);font-size:14px;color:var(--muted)}
+.plan ul{margin:14px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
+.plan.hl{border-color:var(--orange);background:rgba(232,89,10,.08)}
+.bars{margin-top:22px;display:grid;gap:10px}
+.barrow{display:grid;grid-template-columns:minmax(150px,240px) 1fr 54px;gap:12px;align-items:center;font-size:14px}
+@media (max-width:560px){.barrow{grid-template-columns:120px 1fr 46px;font-size:12.5px}}
+.track{height:14px;border-radius:999px;background:#ECE7DC;overflow:hidden;position:relative}
+.fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--orange),var(--orange2));transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.floor{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.barrow b{font-variant-numeric:tabular-nums;text-align:right}
+/* tech */
+.arch{display:grid;gap:12px;margin-top:32px}
+.tier{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(27,42,94,.3)}
+.tier small{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange2)}
+.tier .row{margin-top:10px}
+.box{border:1px solid var(--line2);border-radius:10px;padding:8px 12px;font-size:13.5px;background:var(--bg)}
+.arrow{text-align:center;font-family:var(--mono);color:var(--dim);font-size:12px}
+.intg{margin-top:22px}
+.cloud{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;min-height:90px}
+.cloud span{border:1px solid var(--line2);border-radius:8px;padding:6px 10px;font-size:13px;color:var(--fg);background:rgba(14,22,49,.5)}
+/* status */
+.status{width:100%;border-collapse:collapse;margin-top:18px;font-size:14.5px}
+.status td{padding:12px 10px;border-top:1px solid #E6E1D7;vertical-align:top}
+.status td:last-child{text-align:right;white-space:nowrap}
+.status tr[hidden]{display:none}
+/* get */
+.get li{margin:0 0 10px}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.check li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:15px}
+.check li::before{content:"✓";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;font-size:13px}
+.check b{display:block}
+.check span{color:var(--muted);font-size:14px}
+/* footer */
+.closing{text-align:center;padding:110px 0}
+.closing h2{font-size:clamp(38px,6vw,76px)}
+.foot{padding:28px 0;color:var(--dim);font-size:13px;text-align:center}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+.note{font-size:12.5px;color:var(--dim);margin-top:14px}
+.paper .note{color:var(--inkmuted)}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top">Brand<span>Brahma</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#problem">Problem</a><a href="#journey">Journey</a><a href="#os">Five OS</a><a href="#loop">How it works</a>
+      <a href="#why">Why buy</a><a href="#model">Model</a><a href="#traction">Traction</a><a href="#tech">Tech</a>
+      <a href="#status">Status</a><a href="#get">You get</a><a href="#contact">Contact</a>
+    </nav>
+    <span class="sale">For sale</span>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <svg class="lines" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,80 C380,80 460,330 600,350"/><path class="run" d="M0,80 C380,80 460,330 600,350"/>
+    <path d="M0,620 C380,620 460,370 600,350"/><path class="run" style="animation-delay:-2.4s" d="M0,620 C380,620 460,370 600,350"/>
+    <path d="M0,350 C300,350 420,350 600,350"/>
+    <path d="M1200,80 C820,80 740,330 600,350"/><path class="run" style="animation-delay:-4.1s" d="M1200,80 C820,80 740,330 600,350"/>
+    <path d="M1200,620 C820,620 740,370 600,350"/><path class="run" style="animation-delay:-1.2s" d="M1200,620 C820,620 740,370 600,350"/>
+    <path d="M1200,350 C900,350 780,350 600,350"/>
+  </svg>
+  <div class="wrap">
+    <span class="forsale"><b>For sale</b> The complete platform, code, AI engines, brand and domain</span>
+    <h1 id="h1">The agentic AI platform<br>for <em>brand creation</em>.</h1>
+    <p class="verbs" aria-label="Name it. Brand it. Market it. Sell it.">
+      <span>Name it.</span> <span>Brand it.</span> <span>Market it.</span> <span>Sell it.</span>
+    </p>
+    <p class="lede">BrandBrahma is one AI platform for a whole business: <b>5 AI operating systems and 30+ AI agents</b> that find the name, design the logo and videos, grow the marketing, find the buyers and sell the right domain. One brief, one brand brain, from idea to a brand that sells.</p>
+    <div class="cta">
+      <a class="btn primary" href="#get">See what the buyer gets</a>
+      <a class="btn" href="#os">Explore the five OS</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-count="5">5</b><span>AI operating systems, all live</span></div>
+      <div class="stat"><b data-count="30" data-suffix="+">30+</b><span>AI agents in production</span></div>
+      <div class="stat"><b data-count="525" data-suffix="K">525K</b><span>lines of product code</span></div>
+      <div class="stat"><b data-count="50" data-suffix="+">50+</b><span>AI, data and platform integrations</span></div>
+      <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>organic revenue, zero ad spend</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAHMA -->
+<section class="alt" aria-labelledby="brahma">
+  <div class="wrap grid g2" style="align-items:center;gap:48px">
+    <div class="reveal">
+      <div class="eyebrow">Brahma · the creator</div>
+      <h2 id="brahma" class="quote">Brahma does not audit worlds. <em>Brahma makes them.</em></h2>
+      <p class="tagrow">Create · not consult &nbsp;·&nbsp; Build · not benchmark</p>
+    </div>
+    <div class="reveal">
+      <p class="lede" style="margin-top:0">The name means <b>brand creator</b>, and the platform takes it literally. Every agent is held to one test: <b>did it make something?</b> Not did it analyse, score or summarise. A tool that only tells you what is wrong has done the easy half.</p>
+      <p class="lede">What makes it a platform rather than a bundle: <b>the brief is entered once and every agent works from it.</b> The name cleared in Naming OS is the name the logo, ads, SEO fixes and sales emails are built around.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem" aria-labelledby="problem-h">
+  <div class="wrap">
+    <div class="eyebrow">01 · The problem</div>
+    <h2 id="problem-h" class="h2">Launching a brand takes <em>10 to 20 tools</em>,<br>weeks of work and thousands in fees.</h2>
+    <p class="lede">Naming tools stop at the name. Branding tools stop at the logo. Marketing tools assume you already have both, and sales tools start from a list you don't have. Nobody joins them up.</p>
+    <div class="compare" id="compare">
+      <div class="seg" role="group" aria-label="Compare">
+        <button type="button" aria-pressed="true" data-mode="without">Without BrandBrahma</button>
+        <button type="button" aria-pressed="false" data-mode="with">With BrandBrahma</button>
+      </div>
+      <div class="tools" id="tools"></div>
+      <p class="verdict" id="verdict"></p>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey" class="alt" aria-labelledby="journey-h">
+  <div class="wrap">
+    <div class="eyebrow">02 · One brand brain</div>
+    <h2 id="journey-h" class="h2">From an idea to a brand <em>that sells</em>.</h2>
+    <p class="lede">Five operating systems share one login, one credit wallet and one brand context. Click a step to follow one brief through the platform.</p>
+    <div class="journey" role="tablist" aria-label="Journey" id="journeyTabs"></div>
+    <div class="jpanel">
+      <div class="term" id="jterm" aria-live="polite"></div>
+      <div class="card" id="jcard"></div>
+    </div>
+    <p class="brainline">Illustrative run with a sample brief. Every step reads the same saved brand: <span class="mono">name → identity → marketing → sales → marketplace</span>.</p>
+  </div>
+</section>
+
+<!-- OS EXPLORER -->
+<section id="os" aria-labelledby="os-h">
+  <div class="wrap">
+    <div class="eyebrow">03 · The five AI operating systems</div>
+    <h2 id="os-h" class="h2">Five systems. <em>One memory.</em></h2>
+    <p class="lede">All five are shipped and in use on brandbrahma.com. Pick one to see its agents.</p>
+    <div class="tabs" role="tablist" aria-label="Operating systems" id="osTabs"></div>
+    <div class="paper ospanel" id="osPanel" role="tabpanel"></div>
+  </div>
+</section>
+
+<!-- LOOP -->
+<section id="loop" class="alt" aria-labelledby="loop-h">
+  <div class="wrap">
+    <div class="eyebrow">04 · How the agents work</div>
+    <h2 id="loop-h" class="h2">Agents that act, <em>with you in control</em>.</h2>
+    <p class="lede">Nothing changes on a customer's website, ad account or social profile until they approve it. Then the agent proves the result. Click a stage.</p>
+    <div class="loop" role="tablist" aria-label="Agent loop" id="loopTabs"></div>
+    <div class="card loopout" id="loopOut" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <div class="eyebrow">05 · Why buy BrandBrahma</div>
+    <h2 id="why-h" class="h2">Years of build, <em>ready to scale</em>.</h2>
+    <div class="grid g4" style="margin-top:36px" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section id="model" class="alt" aria-labelledby="model-h">
+  <div class="wrap">
+    <div class="eyebrow">06 · Business model</div>
+    <h2 id="model-h" class="h2">Free to start. <em>Paid to grow.</em></h2>
+    <p class="lede">Free audit → paid credits for the fix → a Pro or Max plan → the marketplace. One credit wallet works across every agent, in USD and INR. Defaults shown; every price is editable in WP Admin.</p>
+    <div class="toggles">
+      <div class="seg" role="group" aria-label="Billing period" id="period">
+        <button type="button" aria-pressed="true" data-v="monthly">Monthly</button>
+        <button type="button" aria-pressed="false" data-v="annual">Annual</button>
+      </div>
+      <div class="seg" role="group" aria-label="Currency" id="currency">
+        <button type="button" aria-pressed="true" data-v="usd">USD</button>
+        <button type="button" aria-pressed="false" data-v="inr">INR</button>
+      </div>
+    </div>
+    <div class="grid g4 plans" id="plans"></div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Marketplace</h3><p>Flat 10% commission on domain sales, listing for 1 credit, BrandBrahma Escrow holds the money until the domain is the buyer's.</p></div>
+      <div class="card"><h3>Sales OS and partners</h3><p>Lead packs of 25 (15 credits) and 100 (50 credits), refunded for leads not found. Partners pay 1 credit per email and earn 20% on referred customers' first year.</p></div>
+    </div>
+
+    <div class="paper" style="margin-top:28px">
+      <div class="eyebrow" style="color:#B84505">The 150% margin rule</div>
+      <h3 style="font-size:clamp(26px,3vw,36px)">Every paid job earns at least 2.5× its cost.</h3>
+      <p class="muted" style="margin-top:8px;max-width:70ch">Earned ÷ AI and data cost, after 18% GST and payment fees, at pay-as-you-go prices. The line marks the 2.5× floor. Each job also has a hard dollar cap and refunds itself on failure.</p>
+      <div class="bars" id="bars"></div>
+      <p class="note">Source: internal margin report, December 2026. Costs estimated from code, with logo and page-scan costs measured on live calls. Real cost per job is recorded in WP Admin → Creator Hub → Usage &amp; margin.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRACTION -->
+<section id="traction" aria-labelledby="tr-h">
+  <div class="wrap">
+    <div class="eyebrow">07 · Traction so far</div>
+    <h2 id="tr-h" class="h2">Live, earning, <em>and organic</em>.</h2>
+    <div class="grid g3" style="margin-top:36px">
+      <div class="card"><h3 style="font-family:var(--display);font-weight:400;font-size:40px">Oct 2026</h3><p>All five operating systems live on brandbrahma.com.</p></div>
+      <div class="card"><h3 style="font-family:var(--display);font-weight:400;font-size:40px">≈ $4K</h3><p>Revenue in the first two months, 100% organic, zero ad spend.</p></div>
+      <div class="card"><h3 style="font-family:var(--display);font-weight:400;font-size:40px">INR + USD</h3><p>Credit economy, subscriptions and marketplace transactions all live.</p></div>
+      <div class="card"><h3>Real brands shipped</h3><p>Client brands delivered with Branding OS; names found with Naming OS and launched, such as Zysia, Maera, Avnee, Vayoo and LucidHunch.</p></div>
+      <div class="card"><h3>Platform approvals</h3><p>Google Ads API Basic access approved. Meta, LinkedIn, Google and Pinterest review scripts ready.</p></div>
+      <div class="card"><h3>Marketing ready to run</h3><p>Narrated demo and ad videos for nine tools, a launch trailer and a YouTube upload pack.</p></div>
+    </div>
+    <p class="note">Founder-reported, December 2026. Revenue by source, paying users and conversion are in the data room under NDA.</p>
+  </div>
+</section>
+
+<!-- TECH -->
+<section id="tech" class="alt" aria-labelledby="tech-h">
+  <div class="wrap">
+    <div class="eyebrow">08 · Technology</div>
+    <h2 id="tech-h" class="h2">WordPress at the front. <em>Serverless AI</em> behind it.</h2>
+    <p class="lede">A fast admin, content and SEO layer, with long AI work on four separate AWS engines, so the site stays fast and costs scale with use. Claude-first, with automatic fallback to Gemini or OpenAI.</p>
+    <div class="arch">
+      <div class="tier"><small>Edge</small><div class="row"><span class="box">Cloudflare CDN</span><span class="box">brandbrahma.com</span></div></div>
+      <div class="arrow">▼</div>
+      <div class="tier"><small>WordPress · 24 live plugins · ≈ 450K lines</small>
+        <div class="row"><span class="box">Creator Hub &amp; wallet</span><span class="box">AI Authenticator (bbGate)</span><span class="box">Naming OS</span><span class="box">Branding OS</span><span class="box">Marketing OS + Conductor</span><span class="box">Sales OS + bbSend</span><span class="box">Marketplace OS + Escrow</span><span class="box">Design system</span></div></div>
+      <div class="arrow">▼ HMAC-signed jobs · async callbacks ▲</div>
+      <div class="tier"><small>AWS · 4 engines · ≈ 76K lines</small>
+        <div class="row"><span class="box">Identity engine · logos, kits, video</span><span class="box">Marketing engine · console, reports, links, Sales OS</span><span class="box">Market engine · listings, concierge, seller chat</span><span class="box">Naming engine · domains, PDFs</span></div>
+        <div class="row"><span class="box">Lambda</span><span class="box">S3</span><span class="box">DynamoDB</span><span class="box">EventBridge</span><span class="box">FFmpeg</span><span class="box">Headless Chrome</span></div></div>
+    </div>
+    <div class="intg">
+      <h3 style="font-size:28px;margin-top:40px">50+ integrations, wired and metered</h3>
+      <div class="row" style="margin-top:14px" id="intTabs" role="group" aria-label="Integration area"></div>
+      <div class="cloud" id="cloud" aria-live="polite"></div>
+    </div>
+    <div class="grid g4" style="margin-top:32px">
+      <div class="card"><h3>214 test harnesses</h3><p>Each release builds a throwaway WordPress, fakes every outside service and runs route and browser checks.</p></div>
+      <div class="card"><h3>468 engine tests</h3><p>Unit tests for the AWS engines, no network needed.</p></div>
+      <div class="card"><h3>≈ 310 documents</h3><p>Plans with decision logs, release notes with rollback steps, platform review scripts.</p></div>
+      <div class="card"><h3>Run without code</h3><p>Prices, plans, launch switches, engines and payments all managed from WP Admin.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATUS -->
+<section id="status" aria-labelledby="st-h">
+  <div class="wrap">
+    <div class="eyebrow">09 · Where each piece stands</div>
+    <h2 id="st-h" class="h2">Every OS here is an MVP. <em>We would rather tell you.</em></h2>
+    <p class="lede">All five are shipped and in use. None is finished. Each is deliberately narrow, and the architecture underneath was built to scale rather than to demo.</p>
+    <div class="paper" style="margin-top:28px">
+      <div class="row" id="stFilter" role="group" aria-label="Filter by status"></div>
+      <table class="status" id="stTable"><tbody></tbody></table>
+      <p class="note">Confirm exact live versions in WP Admin → Plugins during due diligence.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GET -->
+<section id="get" class="alt" aria-labelledby="get-h">
+  <div class="wrap grid g2" style="gap:48px;align-items:start">
+    <div>
+      <div class="eyebrow">10 · What the buyer gets</div>
+      <h2 id="get-h" class="h2">The whole company's <em>product</em>, in one handover.</h2>
+      <p class="lede">Source, engines, brand, content and the documentation that makes it runnable on day one.</p>
+    </div>
+    <ul class="check">
+      <li><div><b>Complete source code</b><span>24 live WordPress plugins, 4 AWS AI engines, deploy scripts and every test harness.</span></div></li>
+      <li><div><b>The live business</b><span>brandbrahma.com, the BrandBrahma brand, design system, landing pages, content and the credit economy (on terms agreed in the sale).</span></div></li>
+      <li><div><b>≈ 310 plain-language documents</b><span>Product plans, decision logs, release notes with rollback steps, platform review scripts.</span></div></li>
+      <li><div><b>Marketing assets</b><span>Narrated demo videos and ad cuts (16:9, 1:1, 9:16) for nine tools, a launch trailer, YouTube pack and pitch decks.</span></div></li>
+      <li><div><b>Platform access</b><span>Transferable where each platform allows, including approved Google Ads API access and the AWS setup.</span></div></li>
+      <li><div><b>Founder handover</b><span>A walkthrough of operations, releases and engines (terms to agree).</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- NEXT -->
+<section aria-labelledby="next-h">
+  <div class="wrap">
+    <div class="eyebrow">11 · The next chapter</div>
+    <h2 id="next-h" class="h2">One prompt that builds <em>an entire brand</em>.</h2>
+    <p class="lede">The next owner's biggest lever is already designed: join all five operating systems so one brief produces the name, identity, launch videos, marketing plan and first buyers, end to end.</p>
+    <div class="grid g3" style="margin-top:32px">
+      <div class="card"><h3>Ad Autopilot, next phases</h3><p>Winners become new variants, organic posting, then TikTok, LinkedIn, X, Reddit and Pinterest ads.</p></div>
+      <div class="card"><h3>Marketplace for every asset</h3><p>Apps, websites, blogs, social pages and AI agents, with AI pricing, negotiation and trust checks.</p></div>
+      <div class="card"><h3>White-label for agencies</h3><p>The agency tier and client reports already exist; an API and white-label are the next step.</p></div>
+      <div class="card"><h3>Brand Strategy and Messaging OS</h3><p>Positioning, audience, voice and key messages, reading the same brand brain.</p></div>
+      <div class="card"><h3>Video, faster and richer</h3><p>Music library, UGC presenter ads and 1.5-minute demo renders with more Lambda memory.</p></div>
+      <div class="card"><h3>Specialised models</h3><p>Trained on the outcome data every audit, fix and sale already records.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER + CONTACT -->
+<section id="contact" class="alt closing" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="eyebrow" style="justify-content:center">Built by one founder</div>
+    <p class="lede" style="margin:0 auto 40px;text-align:center">A solo founder with 24+ years in sales, marketing and digital assets, including 12 years of domain trading, shipped five AI operating systems, 30+ agents, the marketplace, payments and credits without a development team, an agency or venture funding.</p>
+    <h2 id="close-h">Name it. Brand it.<br><em style="color:var(--orange2)">Market it. Sell it.</em></h2>
+    <p class="lede" style="margin:22px auto 0;text-align:center">For acquisition enquiries, contact the founder through brandbrahma.com. A detailed data room is available under NDA.</p>
+    <div class="cta"><a class="btn primary" href="https://www.brandbrahma.com" rel="noopener">Visit brandbrahma.com</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">© 2026 Raroy India Pvt Ltd · BrandBrahma · Made for founders, everywhere. · Confidential sale overview</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+  /* progress + nav highlight */
+  var prog=$('#progress'),links=$$('.nav a');
+  function onScroll(){var h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    var cur='';links.forEach(function(a){var s=$(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<120)cur=a.getAttribute('href')});
+    links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')===cur)})}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* hero verbs */
+  var verbs=$$('.verbs span'),vi=0;
+  function tickVerb(){verbs.forEach(function(v,i){v.classList.toggle('on',i===vi)});vi=(vi+1)%verbs.length}
+  tickVerb();if(!reduce)setInterval(tickVerb,1400);else verbs.forEach(function(v){v.classList.add('on')});
+
+  /* counters + reveal */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');
+    if(el.dataset.count&&!reduce){var t=+el.dataset.count,suf=el.dataset.suffix||'',st=null;
+      (function step(ts){st=st||ts;var p=Math.min(1,(ts-st)/1100);el.textContent=Math.round(t*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(step)})(performance.now())}
+    if(el.id==='bars')drawBars(true);io.unobserve(el)})},{threshold:.25});
+  $$('[data-count],.reveal').forEach(function(el){io.observe(el)});
+
+  /* problem compare */
+  var tools=[['Name','Name generators, a consultant','days','Naming OS · 8 agents'],['Clear it','Trademark search, company registry, a lawyer','legal fees','Same flow: TM, MCA, 50+ domains'],
+    ['Domain','Registrars and brokers','back and forth','Marketplace OS · escrow'],['Identity','A designer or an agency','weeks · $2K–15K','Branding OS · first logo free'],
+    ['Video','A video editor','per video','6 video agents on your brand'],['Get found','An SEO agency','monthly retainer','Search Visibility OS · SEO, AEO, GEO'],
+    ['Social, content, ads','Managers and an ads agency','retainers + % of spend','Marketing Console · fixes on approval'],['Customers','Lead lists and an SDR','salary or data plans','Sales OS · AI SDR']];
+  function drawTools(mode){$('#tools').innerHTML=tools.map(function(t){return '<div class="tool"><b>'+esc(t[0])+'</b><span>'+esc(mode==='with'?t[3]:t[1])+'</span><i>'+esc(mode==='with'?'one wallet · one brand brain':t[2])+'</i></div>'}).join('');
+    $('#compare').classList.toggle('with',mode==='with');
+    $('#verdict').innerHTML=mode==='with'?'<b>One account, one login, one credit wallet.</b> The brief is entered once and every agent works from it.':'<b>10 to 20 tools that know nothing about each other.</b> Every step means re-entering the same context.'}
+  $$('#compare .seg button').forEach(function(b){b.addEventListener('click',function(){$$('#compare .seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});drawTools(b.dataset.mode)})});
+  drawTools('without');
+
+  /* journey */
+  var J=[
+    {n:'01',v:'Name it',os:'Naming OS',s:'A name you can own',
+     t:['<span class="k">brief</span>  eco-friendly skincare for Gen Z · Sanskrit roots','<span class="d">generating candidates in 20+ languages…</span>','Ojasa    <span class="ok">✓ .com  ✓ TM  ✓ MCA</span>  value checked','Avnee    <span class="ok">✓ .in</span>  alt TLD','<span class="k">saved</span>  Ojasa → brand brain'],
+     c:'<h3>Naming OS</h3><p>Names generated natively in 20+ languages and scripts, then cleared against trademark registries, the MCA company registry and 50+ domain extensions in one pass, and valued before you buy.</p>'},
+    {n:'02',v:'Brand it',os:'Branding OS',s:'Logo, kit, ads, video',
+     t:['<span class="k">reads</span>  Ojasa · skincare · Gen Z','<span class="d">strategy → 6 concepts → cliché gate → QA → art director…</span>','logo     <span class="ok">✓ 2 wordmarks + 2 symbols, SVG</span>','kit      <span class="ok">✓ palette · type · lockups</span>','video    <span class="ok">✓ logo reveal · festival Reel</span>'],
+     c:'<h3>Branding OS</h3><p>Logo engine with automated quality gates and an AI art director, a full brand kit, ads, social posts, merch, a landing page and six video agents, all from one saved brand so nothing drifts.</p>'},
+    {n:'03',v:'Market it',os:'Marketing OS',s:'Audit, fix, verify',
+     t:['<span class="k">ask</span>  why is my traffic dropping?','Search   3 pages slipped off page 1','Ads      mobile clicks down 18%','Social   no posts in 12 days','<span class="ok">3 fixes ready · approve → apply → re-scan</span>'],
+     c:'<h3>Marketing OS</h3><p>The Unified Marketing Console: search, social, content and ads agents answer together on live data, then fix on approval and re-measure. Ad Autopilot writes complete ads with Branding OS creatives.</p>'},
+    {n:'04',v:'Sell it',os:'Sales OS',s:'Your AI SDR',
+     t:['<span class="k">paste</span>  ojasa.com','research  offer · competitors · 4 buyer segments <span class="ok">free</span>','buyers    real companies, scored for fit','people    <span class="ok">✓ verified work emails only</span>','emails    sent from your mailbox · stop on reply'],
+     c:'<h3>Sales OS</h3><p>Paste any link. The AI SDR researches the offer, finds companies that fit and the people who decide, then sends personal emails from the customer\'s own mailbox. Leads not found are refunded.</p>'},
+    {n:'05',v:'Own it',os:'Marketplace OS',s:'Buy or sell the brand',
+     t:['<span class="k">buyer</span>  a short .com for a fintech app under $2,000','concierge picks 6 real listings with reasons','listing   AI-written page · FAQs · SEO · wordmark','checkout  <span class="ok">✓ BrandBrahma Escrow</span>','payout    after transfer · 10% commission'],
+     c:'<h3>Marketplace OS</h3><p>Curated domains from registry-verified sellers, AI listings, a buyer concierge, a request board and brief matching. Money is held in escrow until the domain is the buyer\'s.</p>'}];
+  var jt=$('#journeyTabs'),typer=null;
+  J.forEach(function(j,i){var b=document.createElement('button');b.type='button';b.className='step';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===0);
+    b.innerHTML='<small>'+j.n+' · '+esc(j.os)+'</small><b>'+esc(j.v)+'</b><span>'+esc(j.s)+'</span>';b.addEventListener('click',function(){showJ(i)});jt.appendChild(b)});
+  function showJ(i){$$('.step',jt).forEach(function(b,k){b.setAttribute('aria-selected',k===i)});$('#jcard').innerHTML=J[i].c;
+    var term=$('#jterm'),lines=J[i].t;clearInterval(typer);term.innerHTML='';
+    if(reduce){term.innerHTML=lines.join('<br>');return}var k=0;typer=setInterval(function(){if(k>=lines.length){clearInterval(typer);return}term.innerHTML+=(k?'<br>':'')+lines[k];k++},380)}
+  showJ(0);
+
+  /* OS explorer */
+  var OS=[
+    {id:'naming',tab:'Naming OS',h:'Name it. Clear it. Own it.',p:'Describe your idea. Every name comes back already checked for domain, trademark and company registry.',st:'live',
+     pts:['Names in 20+ languages and scripts, each with its meaning','Trademark (IP India, USPTO, EUIPO), MCA and 50+ domain extensions checked at once','Every domain valued before you buy, with comparable sales','My Names, Name Passport, watchlist and a Brand Kit PDF per name'],
+     ag:[['Sanskrit Name Generator','Rooted names with real meaning','free'],['Startup Name Generator','Short, brandable, domain-ready','free'],['Business Name Generator','Ready for company registration','free'],['Product Name Generator','Names you can trademark','free'],['Domain Name Generator','Live checks across 15 extensions','free'],['Domain Name Appraisal','A value with the reasoning','free'],['Trademark Search','Clearance before you commit',''],['Company Name Search','Checked against the MCA registry',''],['Tagline Generator','Short lines people remember','']]},
+    {id:'brand',tab:'Branding OS',h:'Your brand identity, built to be owned.',p:'Logos, brand kits, ads and videos from one brand. The first logo is free.',st:'live',
+     pts:['Logo engine: Claude strategy, Recraft symbols, cliché and legibility gates, AI art director','Palette, type pairing and lockups in one brand kit','Six video agents on the real logo and brand fonts','Every asset reads the same brand memory, so nothing drifts'],
+     ag:[['AI Logo Generator','Vector SVG concepts; first one free','free'],['AI Brand Kit Generator','Palette, type and lockups',''],['AI Ad Creative Generator','Ads that stop the scroll',''],['AI Social Media Post Generator','On-brand posts for every platform',''],['AI Merch Mockup Generator','Apparel, packaging and swag',''],['AI Landing Page Generator','A launch-ready page in your brand',''],['AI Video Generator','Five video agents in one place','new'],['AI Video Ad Generator','15-second ads filmed by AI','new'],['Logo Animation Maker','Your real logo, revealed with sound','new'],['Animated Ad Maker','A still ad turned into video','new'],['Festival Video Maker','Greeting Reels in your customers\' script','new'],['Product Demo Video Maker','Paste your site, get a narrated demo','new'],['Brand Audit OS','Score your brand, see the gaps',''],['Pitch Deck Generator','An investor-ready deck from your idea',''],['Marketing Strategy Generator','Channels, budget and a 90-day plan','']]},
+    {id:'market',tab:'Marketing OS',h:'It finds the gaps. Then it closes them.',p:'Ask in plain words. Your search, social, content and ads agents answer together, then fix on your approval.',st:'live',
+     pts:['Unified Marketing Console: one chat in front of every audit and autopilot','SEO, AEO and GEO: ranked on Google and in AI answer engines','Fixes run only when approved, then a re-scan proves the lift','Posting to 8 platforms and a monthly Autopilot, included on Max'],
+     ag:[['Marketing Health Score','Your whole marketing, scored in ~20 s','free'],['Search Visibility Audit','SEO, AEO and GEO in one score',''],['Local SEO Audit','Maps and local pack gaps',''],['Keyword & Competition Radar','Keywords you can win',''],['Page One Finder','Pages just off Google page 1','free'],['Link & Mention Agent','Earn links, you approve',''],['Social Presence Audit','Your profiles, scored',''],['Viral Content Fingerprint','Why your best posts work',''],['30-Day Content Calendar','A month of posts, planned',''],['Content Gap Analyzer','Topics you never covered',''],['Brand Voice & Content DNA','How your brand sounds','free'],['Viral Hook Generator','Scroll-stopping first lines',''],['AI Ad Grader','Your Google ad, scored',''],['Competitor Ad Spy','The ads your rivals run',''],['Ad Creative Audit','Your live creative, scored',''],['Google Ads Campaign Review','Ranked fixes, Ad Watchdog, agency tier','new'],['Ad Autopilot','Ads researched, written, designed','new']]},
+    {id:'sales',tab:'Sales OS',h:'An AI SDR for the team of one.',p:'Paste any link. Your AI SDR finds who decides and emails each one.',st:'live',
+     pts:['Research from any link: website, product page, app, extension, AI agent or blog','Real companies, scored for fit, with direct competitors flagged','Only verified personal work emails count; role inboxes never sold','Emails from the customer\'s own mailbox; follow-ups stop on a reply'],
+     ag:[['Research your offer','Offer, competitors, buyer segments','free'],['Find buyers','Real companies, scored for fit',''],['Decision makers','Verified work emails, lead packs of 25 or 100',''],['Personal cold emails','Sent from your mailbox',''],['Reply tracking','Follow-ups stop on a reply','']]},
+    {id:'mkt',tab:'Marketplace OS',h:'Buy the brand, or sell it.',p:'Buy from registry-verified sellers. Your money is held until the domain is yours.',st:'live',
+     pts:['Curated premium, brandable, Sanskrit, AI-startup and exact-match domains','AI listing agent writes the whole sales page, one or 50 at a time','BrandBrahma Escrow, OTP checkout, transfer agent and disputes','Flat 10% commission; built to trade apps, sites, blogs, pages and AI agents next'],
+     ag:[['AI Listing Agent','The whole listing, written for you',''],['Buyer Concierge','Plain-words search over real listings','free'],['Domain Request Board','What buyers are asking for','free'],['Brief Matcher + Recruiter','Matches briefs, pulls in sellers',''],['Seller console and chat','Why isn\'t my domain selling?','free'],['Escrow and transfers','Paid out only after transfer','']]}];
+  var ot=$('#osTabs');
+  OS.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===0);b.textContent=o.tab;b.addEventListener('click',function(){showOS(i)});ot.appendChild(b)});
+  function showOS(i){$$('.chip',ot).forEach(function(b,k){b.setAttribute('aria-selected',k===i)});var o=OS[i];
+    $('#osPanel').innerHTML='<div class="oshead"><div><span class="pill live">Live</span><h3 style="margin-top:10px">'+esc(o.h)+'</h3><p>'+esc(o.p)+'</p></div><div class="mono" style="font-size:13px;color:var(--inkmuted)">'+o.ag.length+' agents and tools</div></div>'+
+      '<ul class="ospoints">'+o.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul>'+
+      '<div class="agents">'+o.ag.map(function(a){var tag=a[2]==='free'?'<span class="pill free">Free</span>':a[2]==='new'?'<span class="pill soon">New</span>':'';return '<div class="agent"><b>'+esc(a[0])+tag+'</b><span>'+esc(a[1])+'</span></div>'}).join('')+'</div>'}
+  showOS(0);
+
+  /* loop */
+  var L=[['Audit','Live data, scored in code','Every score comes from live sources: search rankings, AI answer engines, registries, ad accounts and social profiles. The AI explains the numbers; it is not allowed to invent them.'],
+    ['Plan','A price on every step','The agent proposes a plan with the price of each step on the button. Small safe plans just run; bigger ones get one "Do all" with the total first.'],
+    ['Approve','The customer decides','Nothing changes on a website, ad account or social profile until the customer approves. Ad changes are queued for approval and each keeps an undo.'],
+    ['Act','The agent applies the fix','Approved fixes are written into the site, ad account or calendar, or delivered as copy-ready steps where the agent can\'t edit. A failed job is refunded automatically.'],
+    ['Verify','A re-scan proves the lift','The part worth watching. Plenty of tools tell you what is wrong. BrandBrahma applies the fix, then re-measures, and the Conductor remembers the outcome for the next move.']];
+  var lt=$('#loopTabs');
+  L.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.className='stage';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===0);b.innerHTML='<small>0'+(i+1)+'</small><b>'+esc(s[0])+'</b>';b.addEventListener('click',function(){showL(i)});lt.appendChild(b)});
+  function showL(i){$$('.stage',lt).forEach(function(b,k){b.setAttribute('aria-selected',k===i)});$('#loopOut').innerHTML='<h3>'+esc(L[i][1])+'</h3><p>'+esc(L[i][2])+'</p>'}
+  showL(0);
+
+  /* why */
+  var W=[['The only connected journey','Naming, identity, video, marketing with fixes, an AI SDR and a marketplace on one shared brand context. Point tools each cover a slice.'],
+    ['Five products, already live','All five operating systems shipped and in use since October 2026, with credits, plans and marketplace transactions.'],
+    ['Agents that build','Approved fixes go into the site and a re-scan proves the result. Real data in, no invented numbers out.'],
+    ['Margin engineered in','Every job priced at 2.5× cost or more, capped per job, refunded on failure. Most audits earn 10× to 50×.'],
+    ['A funnel that converts free','15+ free audits and tools hand their result into a paid agent. First revenue came with zero ad spend.'],
+    ['India-first, global-ready','20+ languages, Sanskrit naming, IP India and MCA, INR with GST, Indian-script video, plus USD and international cards.'],
+    ['Serious engineering','≈ 525K lines, 4 AWS engines, 214 release harnesses, 468 engine tests, rollback notes for every version.'],
+    ['Operable without developers','Built and run by a no-code founder. Prices, plans, switches and engines all live in WP Admin.']];
+  $('#whyGrid').innerHTML=W.map(function(w,i){return '<div class="card reveal"><div class="mono" style="color:var(--orange2);font-size:12px">0'+(i+1)+'</div><h3 style="margin-top:6px">'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join('');
+  $$('#whyGrid .reveal').forEach(function(el){io.observe(el)});
+
+  /* plans */
+  var P={usd:{sym:'$',free:'0',pro:{monthly:20,annual:200},max:{monthly:60,annual:600},proC:{monthly:30,annual:360},maxC:{monthly:108,annual:1296},pack:'12 for $10 · 31 for $25 · 65 for $50'},
+         inr:{sym:'₹',free:'0',pro:{monthly:1599,annual:15990},max:{monthly:4799,annual:47990},proC:{monthly:25,annual:300},maxC:{monthly:91,annual:1092},pack:'INR packs at the same rates'}};
+  var per='monthly',cur='usd';
+  function fmt(n){return n.toLocaleString('en-IN')}
+  function drawPlans(){var p=P[cur],u=per==='monthly'?'/mo':'/yr';
+    $('#plans').innerHTML=
+      '<div class="card plan"><h3>Free</h3><div class="price">'+p.sym+'0</div><p>Free first run on every tool</p><ul><li>3 credits a month</li><li>Free audits and generators</li><li>First logo free</li></ul></div>'+
+      '<div class="card plan"><h3>Pay as you go</h3><div class="price">1 cr <small>≈ $1</small></div><p>One balance, every agent</p><ul><li>'+esc(p.pack)+'</li><li>Price on the button</li><li>Failed jobs refunded</li></ul></div>'+
+      '<div class="card plan hl"><h3>Pro</h3><div class="price">'+p.sym+fmt(p.pro[per])+'<small>'+u+'</small></div><p>'+fmt(p.proC[per])+' credits '+(per==='monthly'?'a month':'a year')+'</p><ul><li>40 console answers a month</li><li>Annual: 12 months for the price of 10</li></ul></div>'+
+      '<div class="card plan"><h3>Max</h3><div class="price">'+p.sym+fmt(p.max[per])+'<small>'+u+'</small></div><p>'+fmt(p.maxC[per])+' credits '+(per==='monthly'?'a month':'a year')+'</p><ul><li>120 console answers a month</li><li>Autopilot included</li><li>+45% on top-ups</li></ul></div>'}
+  function seg(id,fn){$$('#'+id+' button').forEach(function(b){b.addEventListener('click',function(){$$('#'+id+' button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});fn(b.dataset.v);drawPlans()})})}
+  seg('period',function(v){per=v});seg('currency',function(v){cur=v});drawPlans();
+
+  /* margin bars */
+  var B=[['Social Presence Audit, 1 channel',51],['Competitor check',41],['Whole-site audit, 50 pages',29],['Viral Content Fingerprint',27],['Google Ads Campaign Review',27],['Search Visibility full report',12],['Link Campaign, 25 contacts',7],['Logo generation (worst case)',3]];
+  var max=55;
+  $('#bars').innerHTML=B.map(function(b){return '<div class="barrow"><span>'+esc(b[0])+'</span><div class="track"><div class="fill" data-w="'+(b[1]/max*100)+'"></div><div class="floor" style="left:'+(2.5/max*100)+'%" title="2.5× floor"></div></div><b>'+b[1]+'×</b></div>'}).join('');
+  function drawBars(){$$('#bars .fill').forEach(function(f){f.style.width=f.dataset.w+'%'})}
+  io.observe($('#bars'));if(reduce)drawBars();
+
+  /* integrations */
+  var I={'AI':['Anthropic Claude','Google Gemini','OpenAI','Groq','Voyage AI','Recraft','ElevenLabs','fal.ai'],
+    'Search data':['DataForSEO','Google PageSpeed','Search Console','Google Places','OpenPageRank','Jina','Firecrawl','ScraperAPI','SerpAPI'],
+    'Social':['Meta','Instagram','Threads','LinkedIn','X','Pinterest','YouTube','Business Profile','TikTok data','ScrapeCreators','Apify','PhantomBuster','Meta Ad Library'],
+    'Ads':['Google Ads API','Meta Marketing API','Microsoft Ads','LinkedIn Ads','X Ads'],
+    'Sales & email':['Hunter','Gmail','Google Workspace','Microsoft 365','SMTP'],
+    'Naming & legal':['WIPO · IP India','USPTO','EUIPO','MCA India','Companies House','RDAP','WhoisXML','Spaceship','Namecheap'],
+    'Payments':['Razorpay','PayPal','PayGlocal','Bank transfer','Escrow'],
+    'Infrastructure':['AWS Lambda','S3','DynamoDB','EventBridge','Cloudflare','reCAPTCHA','Social login']};
+  var keys=['All'].concat(Object.keys(I)),it=$('#intTabs');
+  keys.forEach(function(k,i){var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed',i===0);b.textContent=k;b.addEventListener('click',function(){$$('.chip',it).forEach(function(x){x.setAttribute('aria-pressed',x===b)});drawCloud(k)});it.appendChild(b)});
+  function drawCloud(k){var list=k==='All'?Object.keys(I).reduce(function(a,x){return a.concat(I[x])},[]):I[k];$('#cloud').innerHTML=list.map(function(s){return '<span>'+esc(s)+'</span>'}).join('')}
+  drawCloud('All');
+
+  /* status */
+  var S=[['Naming OS, all 8 agents','live','Live'],['Brand Identity OS: logo, kit, ads, social, merch, landing page','live','Live'],['Brand Audit OS','live','Live'],['Six video agents','live','Live · new'],
+    ['Unified Marketing Console and 17 agents','live','Live'],['Ad Autopilot with image and video creatives','live','Live · new'],['Link Studio','live','Live'],['Marketing Health Score','live','Live'],
+    ['Google Ads Campaign Review, Ad Watchdog, agency tier','built','Built · Meta fixes after approval'],['Social posting to 8 platforms','built','Built · opens per platform approval'],['Monthly Autopilot','built','Built · admins first'],
+    ['Sales OS (AI SDR)','live','Live · new'],['Marketplace OS with escrow, concierge, seller chat','live','Live'],['Brand Strategy OS, Brand Messaging OS','soon','Coming soon'],['Marketplace AI pricing, negotiation, trust checks','soon','Planned']];
+  var sf=$('#stFilter'),fl=[['all','All'],['live','Live'],['built','Built'],['soon','Next']];
+  fl.forEach(function(f,i){var b=document.createElement('button');b.type='button';b.className='chip';b.style.color='var(--ink)';b.style.borderColor='#D9D3C7';b.setAttribute('aria-pressed',i===0);b.textContent=f[1];
+    b.addEventListener('click',function(){$$('.chip',sf).forEach(function(x){x.setAttribute('aria-pressed',x===b);x.style.color=x===b?'#fff':'var(--ink)';x.style.background=x===b?'var(--ink)':'transparent'});
+      $$('#stTable tr').forEach(function(r){r.hidden=!(f[0]==='all'||r.dataset.s===f[0])})});sf.appendChild(b)});
+  $$('.chip',sf)[0].style.background='var(--ink)';$$('.chip',sf)[0].style.color='#fff';
+  $('#stTable tbody').innerHTML=S.map(function(s){return '<tr data-s="'+s[1]+'"><td>'+esc(s[0])+'</td><td><span class="pill '+s[1]+'">'+esc(s[2])+'</span></td></tr>'}).join('');
+})();
+</script>
+</body>
+</html>
